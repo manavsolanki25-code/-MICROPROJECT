@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us</title>
+<link rel="stylesheet" href="microprojectcontactus.css">
+<script>
+function goToHomePage() {
+window.location.href = "microproject.html";
+}
+</script>
+<style>
+.cancel-button {
+position: absolute; 
+top: 10px; 
+right: 10px; 
+padding: 8px 15px;
+background-color: #f44336;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+}
+body{
+background:url("https://images.pexels.com/photos/247376/pexels-photo-247376.jpeg?cs=srgb&dl=pexels-pixabay-247376.jpg&fm=jpg")no-repeat center/cover;
+}
+</style>
+</head>
+<body>
+<button class="cancel-button" onclick="goToHomePage()">X</button>
+<div class="container">
+<h1>Contact Us</h1>
+<p>We'd love to hear from you! Please fill out the form below or use our contact details.</p>
+<div class="contact-info">
+<h2>Our Details</h2>
+<p><strong>Phone:</strong>8291020432</p>
+<p><strong>Address:</strong> 123 Main Street, Anytown, India</p>
+</div>
+<h2>Send Us a Message</h2>
+<div class="form-group">
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+</div>
+<div class="form-group">
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="form-group">
+<label for="subject">Subject:</label>
+<input type="text" id="subject" name="subject">               
+</div>
+<div class="form-group">
+<label for="message">Message:</label>
+<textarea id="message" name="message" rows="5" required></textarea>
+</div>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</body>
+</html>

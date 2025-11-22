@@ -1,0 +1,105 @@
+html{
+ scroll-behavior: smooth;
+}
+
+a{
+color:white;
+}
+
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #efe7e1;
+}
+
+header {
+background:#544236;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+nav {
+background:#a1a17f;
+padding: 10px;
+text-align: center;
+}
+
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+}
+.card{
+    max-width:850px;
+    margin:20px auto;
+    background:#ffffffd9;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 12px #00000025;
+}
+
+.hero {
+background: url('https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnature.2016.20567/MediaObjects/41586_2016_Article_BFnature201620567_Figb_HTML.jpg') no-repeat center/cover;
+height: 350px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+font-size: 2rem;
+padding: 20px;
+text-align: center;
+opacity:0.7;
+}
+
+section {
+padding: 30px;
+max-width: 900px;
+margin: auto;
+}
+
+h2 {
+color: #402d21;
+}
+
+.animal-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+
+.animal-card {
+background: white;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+overflow: hidden;
+text-align: center;
+}
+
+.animal-card img {
+width: 100%;
+height: 198px;
+object-fit: cover;
+}
+
+.btn {
+display: inline-block;
+padding: 10px 20px;
+background: #2c6e49;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+margin: 15px 0;
+}
+
+footer {
+background: #2c6e49;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 40px;
+}
+
